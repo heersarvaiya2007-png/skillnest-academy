@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Gallery | SkillNest Computer Academy</title>
+    <meta name="description" content="Explore classroom learning, workshops, events, and student achievements at SkillNest Computer Academy.">
+    <script>
+      try {
+        if (localStorage.getItem("theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+          document.documentElement.setAttribute("data-bs-theme", "dark");
+        }
+      } catch (error) {
+        // The page can still load when browser storage is unavailable.
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+  </head>
+  <body>
+    <div id="site-header"></div>
+    <main id="main-content">
+      <section class="page-banner" aria-labelledby="gallery-page-title">
+        <span class="page-banner-blob page-banner-blob--one" aria-hidden="true"></span>
+        <span class="page-banner-blob page-banner-blob--two" aria-hidden="true"></span>
+        <span class="page-banner-blob page-banner-blob--three" aria-hidden="true"></span>
+        <div class="container page-banner-content">
+          <h1 id="gallery-page-title" data-aos="fade-up">Our <span class="gradient-text">Gallery</span></h1>
+          <nav class="page-banner-breadcrumb glass" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <i class="bi bi-chevron-right" aria-hidden="true"></i>
+            <span aria-current="page">Gallery</span>
+          </nav>
+        </div>
+      </section>
+
+      <section class="sn-gallery-page section-padding" aria-labelledby="sn-gallery-title">
+        <div class="container">
+          <header class="sn-gallery-heading" data-aos="fade-up">
+            <span class="sn-about-eyebrow">Moments at SkillNest</span>
+            <h2 id="sn-gallery-title">Learning, creating, <span class="gradient-text">celebrating</span></h2>
+            <p>A glimpse of the people and moments that make our learning community.</p>
+          </header>
+
+          <div class="sn-gallery-tools">
+            <div class="sn-gallery-filters" role="group" aria-label="Filter gallery by category">
+              <button class="sn-gallery-filter is-active" type="button" data-gallery-category="All" aria-pressed="true">All</button>
+              <button class="sn-gallery-filter" type="button" data-gallery-category="Classroom" aria-pressed="false">Classroom</button>
+              <button class="sn-gallery-filter" type="button" data-gallery-category="Events" aria-pressed="false">Events</button>
+              <button class="sn-gallery-filter" type="button" data-gallery-category="Workshops" aria-pressed="false">Workshops</button>
+              <button class="sn-gallery-filter" type="button" data-gallery-category="Certificates" aria-pressed="false">Certificates</button>
+            </div>
+            <p class="sn-gallery-count" id="gallery-count" aria-live="polite">Showing photos...</p>
+          </div>
+
+          <div class="sn-gallery-grid" id="gallery-grid" aria-label="SkillNest photo gallery"></div>
+          <p class="sn-gallery-empty" id="gallery-empty" hidden>No photos in this category yet.</p>
+        </div>
+      </section>
+
+      <div class="modal fade sn-gallery-lightbox" id="gallery-lightbox" tabindex="-1" aria-labelledby="gallery-lightbox-caption" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+          <div class="modal-content">
+            <button class="sn-gallery-lightbox-close" type="button" data-bs-dismiss="modal" aria-label="Close gallery image">
+              <i class="bi bi-x-lg" aria-hidden="true"></i>
+            </button>
+            <div class="modal-body">
+              <img class="sn-gallery-lightbox-image" id="gallery-lightbox-image" src="" alt="">
+              <button class="sn-gallery-lightbox-control sn-gallery-lightbox-previous" id="gallery-previous" type="button" aria-label="Previous image">
+                <i class="bi bi-chevron-left" aria-hidden="true"></i>
+              </button>
+              <button class="sn-gallery-lightbox-control sn-gallery-lightbox-next" id="gallery-next" type="button" aria-label="Next image">
+                <i class="bi bi-chevron-right" aria-hidden="true"></i>
+              </button>
+              <div class="sn-gallery-lightbox-caption">
+                <span class="sn-gallery-lightbox-category" id="gallery-lightbox-category"></span>
+                <h2 id="gallery-lightbox-caption"></h2>
+                <p id="gallery-lightbox-position" aria-live="polite"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <div id="site-footer"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/gallery.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact Us | SkillNest Computer Academy</title>
+    <meta name="description" content="Contact SkillNest Computer Academy in Bhavnagar, ask about a course, or send an admission enquiry.">
+    <script>
+      try {
+        if (localStorage.getItem("theme") === "dark") {
+          document.documentElement.setAttribute("data-theme", "dark");
+          document.documentElement.setAttribute("data-bs-theme", "dark");
+        }
+      } catch (error) {
+        // The page can still load when browser storage is unavailable.
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+  </head>
+  <body>
+    <div id="site-header"></div>
+    <main id="main-content">
+      <section class="page-banner" aria-labelledby="contact-page-title">
+        <span class="page-banner-blob page-banner-blob--one" aria-hidden="true"></span>
+        <span class="page-banner-blob page-banner-blob--two" aria-hidden="true"></span>
+        <span class="page-banner-blob page-banner-blob--three" aria-hidden="true"></span>
+        <div class="container page-banner-content">
+          <h1 id="contact-page-title" data-aos="fade-up">Contact <span class="gradient-text">Us</span></h1>
+          <nav class="page-banner-breadcrumb glass" aria-label="Breadcrumb">
+            <a href="index.html">Home</a>
+            <i class="bi bi-chevron-right" aria-hidden="true"></i>
+            <span aria-current="page">Contact</span>
+          </nav>
+        </div>
+      </section>
+
+      <section class="sn-contact-page section-padding" aria-labelledby="sn-contact-intro-title">
+        <div class="container">
+          <header class="sn-contact-heading" data-aos="fade-up">
+            <span class="sn-about-eyebrow">We're here to help</span>
+            <h2 id="sn-contact-intro-title">Let's plan your <span class="gradient-text">next step</span></h2>
+            <p>Visit us, give us a call, or send an enquiry. Our team will help you find the right course.</p>
+          </header>
+
+          <div class="sn-contact-info-grid">
+            <article class="sn-contact-info-card glass" data-aos="fade-up">
+              <span class="sn-contact-info-icon sn-contact-info-icon--visit" aria-hidden="true"><i class="bi bi-geo-alt-fill"></i></span>
+              <div>
+                <h3>Visit Us</h3>
+                <p>Bhavnagar, Gujarat, India</p>
+                <a href="https://maps.google.com/?q=Bhavnagar%2C+Gujarat" target="_blank" rel="noopener noreferrer">Get directions <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+              </div>
+            </article>
+            <article class="sn-contact-info-card glass" data-aos="fade-up" data-aos-delay="100">
+              <span class="sn-contact-info-icon sn-contact-info-icon--call" aria-hidden="true"><i class="bi bi-telephone-fill"></i></span>
+              <div>
+                <h3>Call Us</h3>
+                <p>Speak with our admissions team.</p>
+                <a href="tel:+919876543210">+91 98765 43210 <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+              </div>
+            </article>
+            <article class="sn-contact-info-card glass" data-aos="fade-up" data-aos-delay="200">
+              <span class="sn-contact-info-icon sn-contact-info-icon--email" aria-hidden="true"><i class="bi bi-envelope-fill"></i></span>
+              <div>
+                <h3>Email Us</h3>
+                <p>Send your questions any time.</p>
+                <a href="mailto:info@skillnest.example">info@skillnest.example <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="sn-contact-columns">
+            <section class="sn-contact-form-card glass" aria-labelledby="sn-contact-form-title" data-aos="fade-right">
+              <div class="sn-contact-form-heading">
+                <span class="sn-about-eyebrow">Admissions enquiry</span>
+                <h2 id="sn-contact-form-title">Tell us what you're looking for</h2>
+                <p>Share a few details and we'll help you explore your options.</p>
+              </div>
+
+              <div class="sn-contact-success" id="contact-success" role="status" aria-live="polite" tabindex="-1" hidden>
+                <span class="sn-contact-success-icon" aria-hidden="true"><i class="bi bi-check-lg"></i></span>
+                <div>
+                  <h3>Thank you, <span id="contact-success-name"></span>!</h3>
+                  <p id="contact-success-details"></p>
+                  <button class="sn-contact-another" type="button" id="contact-another-enquiry">Send another enquiry</button>
+                </div>
+              </div>
+              <div class="sn-contact-form-status alert alert-danger" id="contact-form-status" role="alert" tabindex="-1" hidden></div>
+
+              <form class="sn-contact-form" id="contact-enquiry-form" novalidate>
+                <div class="form-floating sn-contact-field">
+                  <input class="form-control" id="contact-full-name" name="name" type="text" placeholder="Full Name" autocomplete="name" minlength="2" required aria-describedby="contact-full-name-feedback">
+                  <label for="contact-full-name">Full Name</label>
+                  <div class="invalid-feedback" id="contact-full-name-feedback">Please enter your full name (at least 2 characters).</div>
+                </div>
+
+                <div class="form-floating sn-contact-field">
+                  <input class="form-control" id="contact-email" name="email" type="email" placeholder="Email" autocomplete="email" required aria-describedby="contact-email-feedback">
+                  <label for="contact-email">Email</label>
+                  <div class="invalid-feedback" id="contact-email-feedback">Please enter a valid email address.</div>
+                </div>
+
+                <div class="form-floating sn-contact-field">
+                  <input class="form-control" id="contact-phone" name="phone" type="tel" placeholder="Phone" autocomplete="tel-national" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required aria-describedby="contact-phone-feedback">
+                  <label for="contact-phone">Phone (10 digits)</label>
+                  <div class="invalid-feedback" id="contact-phone-feedback">Enter a 10-digit phone number using numbers only.</div>
+                </div>
+
+                <div class="form-floating sn-contact-field">
+                  <select class="form-select" id="contact-course" name="course" required aria-describedby="contact-course-feedback">
+                    <option value="" selected disabled>Choose a course</option>
+                    <option value="Computer Fundamentals">Computer Fundamentals</option>
+                    <option value="Advanced Excel for Business">Advanced Excel for Business</option>
+                    <option value="Tally Prime with GST">Tally Prime with GST</option>
+                    <option value="Python Programming">Python Programming</option>
+                    <option value="Web Design &amp; Development">Web Design &amp; Development</option>
+                    <option value="Graphic Design with Photoshop">Graphic Design with Photoshop</option>
+                    <option value="Digital Marketing">Digital Marketing</option>
+                    <option value="Spoken English &amp; Communication">Spoken English &amp; Communication</option>
+                  </select>
+                  <label for="contact-course">Course</label>
+                  <div class="invalid-feedback" id="contact-course-feedback">Please choose a course.</div>
+                </div>
+
+                <fieldset class="sn-contact-batch-field" id="contact-batch-field" aria-describedby="contact-batch-feedback">
+                  <legend>Preferred Batch</legend>
+                  <div class="sn-contact-batch-options">
+                    <div class="form-check sn-contact-batch-option">
+                      <input class="form-check-input" id="batch-morning" type="radio" name="preferredBatch" value="Morning" required>
+                      <label class="form-check-label" for="batch-morning">Morning</label>
+                    </div>
+                    <div class="form-check sn-contact-batch-option">
+                      <input class="form-check-input" id="batch-afternoon" type="radio" name="preferredBatch" value="Afternoon" required>
+                      <label class="form-check-label" for="batch-afternoon">Afternoon</label>
+                    </div>
+                    <div class="form-check sn-contact-batch-option">
+                      <input class="form-check-input" id="batch-evening" type="radio" name="preferredBatch" value="Evening" required>
+                      <label class="form-check-label" for="batch-evening">Evening</label>
+                    </div>
+                  </div>
+                  <div class="invalid-feedback" id="contact-batch-feedback">Please select a preferred batch.</div>
+                </fieldset>
+
+                <div class="form-floating sn-contact-field">
+                  <textarea class="form-control sn-contact-message" id="contact-message" name="message" placeholder="Message" required aria-describedby="contact-message-feedback"></textarea>
+                  <label for="contact-message">Message</label>
+                  <div class="invalid-feedback" id="contact-message-feedback">Please enter a message.</div>
+                </div>
+
+                <div class="form-check sn-contact-privacy">
+                  <input class="form-check-input" id="contact-privacy" name="privacyAgreement" type="checkbox" required aria-describedby="contact-privacy-feedback">
+                  <label class="form-check-label" for="contact-privacy">I agree to the <a href="privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a>.</label>
+                  <div class="invalid-feedback" id="contact-privacy-feedback">Please agree to the Privacy Policy to continue.</div>
+                </div>
+
+                <button class="btn-brand sn-contact-submit" type="submit">Send Enquiry <i class="bi bi-arrow-right" aria-hidden="true"></i></button>
+              </form>
+            </section>
+
+            <aside class="sn-contact-location" aria-label="Our location and working hours" data-aos="fade-left">
+              <section class="sn-contact-map-card glass" aria-labelledby="sn-contact-map-title">
+                <div class="sn-contact-side-heading">
+                  <span class="sn-about-eyebrow">Find us</span>
+                  <h2 id="sn-contact-map-title">Visit our academy</h2>
+                </div>
+                <div class="sn-contact-map-frame">
+                  <iframe
+                    title="Map showing Bhavnagar, Gujarat"
+                    src="https://maps.google.com/maps?q=Bhavnagar%2C%20Gujarat%2C%20India&z=13&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen
+                  ></iframe>
+                </div>
+                <p class="sn-contact-address"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Bhavnagar, Gujarat, India</p>
+              </section>
+
+              <section class="sn-contact-hours-card glass" aria-labelledby="sn-contact-hours-title">
+                <div class="sn-contact-side-heading">
+                  <span class="sn-about-eyebrow">We're open</span>
+                  <h2 id="sn-contact-hours-title">Working Hours</h2>
+                </div>
+                <table class="sn-contact-hours-table">
+                  <tbody>
+                    <tr><th scope="row">Monday - Saturday</th><td>8:00 AM - 8:00 PM</td></tr>
+                    <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+                  </tbody>
+                </table>
+                <p class="sn-contact-hours-note"><i class="bi bi-info-circle" aria-hidden="true"></i> Call ahead to arrange a visit with our admissions team.</p>
+              </section>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+    <div id="site-footer"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/components.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+    <script src="js/contact.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
